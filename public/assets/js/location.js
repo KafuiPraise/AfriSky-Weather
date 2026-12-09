@@ -15,7 +15,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 const { latitude, longitude, timestamp } = position.coords; // Include timestamp
 
                 // Using OpenCage Geocoding API to get location details based on coordinates
-                fetch(`https://api.opencagedata.com/geocode/v1/json?q=${latitude}+${longitude}&key=76fa6e1c33974b56bc9300ffe6218c75`)
+                fetch(`https://api.opencagedata.com/geocode/v1/json?q=${latitude}+${longitude}&key=b053f7af4bf54cb9a221e555a84060f2`)
                     .then(response => response.json())
                     .then(response => {
                         // Extracting relevant details from the OpenCage API response
